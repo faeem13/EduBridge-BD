@@ -1,0 +1,377 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Spline+Sans+Mono:wght@400;500&display=swap');
+
+/* ========================================
+   1. ROOT VARIABLES & GLOBAL STYLES
+======================================== */
+:root {
+    --navy: #162A5C;
+    --link: #0037B0;
+    --ink: #0B1C30;
+    --text: #434655;
+    --line: #DCE5F2;
+    --soft: #E2E8F0;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    display: grid;
+    grid-template-columns: 1fr 1.3fr;
+    min-height: 100vh;
+    font: 400 14px/20px "Instrument Sans", sans-serif;
+    color: var(--text);
+    background: #F4F7FC;
+}
+
+h1,
+h2,
+strong,
+button,
+.label,
+.back,
+figcaption,
+.register a,
+.options a {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 600;
+}
+
+a {
+    color: var(--link);
+    text-decoration: none;
+}
+
+small {
+    display: block;
+    font-size: 12px;
+    line-height: 18px;
+    color: var(--soft);
+}
+
+ul {
+    list-style: none;
+}
+
+.icon {
+    display: inline-block;
+    flex: none;
+    width: 18px;
+    height: 18px;
+}
+
+
+/* ========================================
+   2. BRANDING SECTION
+======================================== */
+.branding {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 48px;
+    padding: 32px;
+    background: var(--navy);
+    color: #fff;
+}
+
+.top {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #fff;
+}
+
+.brand strong {
+    display: block;
+    font-size: 18px;
+}
+
+.logo {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    background: #fff;
+    border-radius: 12px;
+    color: var(--navy);
+}
+
+h1 {
+    margin-bottom: 12px;
+    font-size: 36px;
+    line-height: 44px;
+}
+
+.branding h1 + p {
+    font-size: 15px;
+    line-height: 22px;
+    color: var(--soft);
+}
+
+figure {
+    overflow: hidden;
+    border: 1px solid rgba(59, 107, 232, .4);
+    border-radius: 16px;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    transition: transform .4s ease;
+}
+
+figure:hover img {
+    transform: scale(1.03);
+}
+
+figcaption {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px;
+    padding: 12px 16px;
+    background: rgba(30, 72, 184, .95);
+    font-size: 12px;
+}
+
+figcaption span {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.highlights {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 16px;
+    padding-top: 16px;
+    border-top: 1px solid rgba(59, 107, 232, .3);
+}
+
+.highlights li {
+    display: flex;
+    gap: 10px;
+}
+
+/* ========================================
+   3. MAIN LOGIN SECTION
+======================================== */
+main {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 32px;
+}
+
+.back {
+    align-self: flex-end;
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    font-size: 12px;
+    line-height: 18px;
+    color: var(--text);
+}
+
+.back i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 18px;
+    height: 18px;
+    line-height: 1;
+    margin: 0;
+}
+
+/* ========================================
+   4. LOGIN CARD
+======================================== */
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 100%;
+    max-width: 512px;
+    padding: 32px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .05);
+}
+
+h2 {
+    margin-bottom: 6px;
+    font-size: 24px;
+    line-height: 32px;
+    color: var(--ink);
+}
+
+.label {
+    display: block;
+    margin-bottom: 6px;
+    font-size: 12px;
+    color: var(--ink);
+}
+
+.label b {
+    color: #BA1A1A;
+}
+
+/* ========================================
+   5. ACCOUNT ROLE SELECTION
+======================================== */
+button {
+    border: 0;
+    background: none;
+    color: inherit;
+    cursor: pointer;
+}
+
+.roles {
+    display: flex;
+    gap: 8px;
+    padding: 4px;
+    background: #F8FAFF;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+}
+
+.role {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 8px;
+    border-radius: 6px;
+    font-size: 12px;
+}
+
+.role.active {
+    background: var(--link);
+    color: #fff;
+}
+
+/* ========================================
+   6. LOGIN FORM & INPUT FIELDS
+======================================== */
+.field {
+    position: relative;
+    margin-bottom: 16px;
+    color: #64748B;
+}
+
+.field input {
+    width: 100%;
+    padding: 11px 44px 11px 40px;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    font: inherit;
+    color: var(--ink);
+}
+
+.field .lead {
+    position: absolute;
+    left: 14px;
+    top: 13px;
+}
+
+.field button {
+    position: absolute;
+    right: 10px;
+    top: 11px;
+}
+
+.options {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+}
+
+.options label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+/* ========================================
+   7. SUBMIT BUTTON & FORM MESSAGE
+======================================== */
+.submit {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    width: 100%;
+    margin-top: 24px;
+    padding: 12px 20px;
+    border-radius: 12px;
+    background: var(--link);
+    color: #fff;
+    font-size: 14px;
+}
+
+#message:not(:empty) {
+    margin-top: 12px;
+    text-align: center;
+    color: var(--link);
+}
+
+/* ========================================
+   8. REGISTRATION LINK & FOOTER
+======================================== */
+.register {
+    padding-top: 16px;
+    border-top: 1px solid var(--line);
+    text-align: center;
+}
+
+.register a {
+    font-size: 12px;
+}
+
+footer {
+    font-size: 12px;
+    text-align: center;
+}
+
+/* ========================================
+   9. RESPONSIVE DESIGN
+======================================== */
+@media (max-width: 900px) {
+    body {
+        grid-template-columns: 1fr;
+    }
+
+    main {
+        order: -1;
+    }
+}
+
+@media (max-width: 500px) {
+    .highlights {
+        grid-template-columns: 1fr;
+    }
+
+    .branding,
+    main {
+        padding: 20px;
+    }
+
+    .card {
+        padding: 20px;
+    }
+}

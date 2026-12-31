@@ -1,0 +1,1048 @@
+@import url('https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Spline+Sans+Mono:wght@400;500;600&display=swap');
+
+/* ========================================
+   1. ROOT & GLOBAL STYLES
+======================================== */
+:root {
+    --navy: #162A5C;
+    --blue: #2151DA;
+    --link: #0037B0;
+    --ink: #0B1C30;
+    --text: #434655;
+    --line: #DCE5F2;
+    --tint: #EFF4FF;
+}
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font: 400 14px/20px "Instrument Sans", sans-serif;
+    color: var(--text);
+    background: #fff;
+}
+
+h1, h2, h3, strong, nav, .btn, .pill, .more,
+.badge, figcaption, .pillars, label span {
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-weight: 600;
+}
+
+h1, h2, h3, strong {
+    color: var(--navy);
+}
+
+h1 {
+    font-size: 36px;
+    line-height: 44px;
+}
+
+h1 span {
+    color: var(--blue);
+}
+
+h2 {
+    font-size: 24px;
+    line-height: 32px;
+}
+
+h3 {
+    font-size: 16px;
+    line-height: 24px;
+    color: var(--ink);
+}
+
+small {
+    display: block;
+    font-size: 12px;
+    line-height: 18px;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    max-width: 100%;
+}
+
+button,
+input,
+select {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+.container,
+.wrap {
+    max-width: 1232px;
+    margin-inline: auto;
+}
+
+.container {
+    padding-inline: 24px;
+    max-width: 1280px;
+}
+
+.wrap {
+    width: calc(100% - 48px);
+}
+
+.icon {
+    display: inline-block;
+    flex: none;
+    width: auto;
+    height: auto;
+    background: none;
+    color: currentColor;
+    vertical-align: middle;
+}
+
+
+/* ========================================
+   2. HEADER & NAVIGATION
+======================================== */
+
+.header {
+    border-bottom: 1px solid var(--line);
+}
+
+.header .container {
+    min-height: 76px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+}
+
+.brand,
+nav,
+.actions,
+.uni {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand strong {
+    display: block;
+    font-size: 18px;
+}
+
+.logo,
+.box {
+    display: grid;
+    place-items: center;
+    flex: none;
+    width: 48px;
+    height: 48px;
+    background: var(--tint);
+    border-radius: 12px;
+}
+
+.logo {
+    width: 40px;
+    height: 40px;
+}
+
+.box {
+    border: 1px solid var(--line);
+    color: var(--link);
+    font-weight: 600;
+}
+
+nav {
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    position: relative;
+    padding-block: 8px;
+    transition: color .25s ease;
+}
+
+nav a:hover {
+    color: var(--blue);
+}
+
+nav .active {
+    color: var(--link);
+    border-bottom: 2px solid var(--blue);
+}
+
+
+/* ========================================
+   3. BUTTONS
+======================================== */
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 22px;
+    border: 0;
+    border-radius: 12px;
+    cursor: pointer;
+    font-size: 14px;
+    transition:
+            background .25s ease,
+            color .25s ease,
+            border-color .25s ease,
+            transform .25s ease,
+            box-shadow .25s ease;
+}
+
+.primary {
+    background: var(--blue);
+    color: #fff;
+}
+
+.primary:hover {
+    background: #1743C0;
+    box-shadow: 0 5px 14px rgba(33, 81, 218, .22);
+    transform: translateY(-2px);
+}
+
+.dark {
+    background: var(--link);
+    color: #fff;
+}
+
+.dark:hover {
+    background: var(--navy);
+    transform: translateY(-2px);
+}
+
+.outline {
+    border: 1px solid var(--link);
+    color: var(--link);
+    background: transparent;
+}
+
+.outline:hover {
+    background: var(--link);
+    color: #fff;
+}
+
+.white {
+    background: #fff;
+    color: var(--navy);
+}
+
+.white:hover {
+    background: var(--tint);
+    transform: translateY(-2px);
+}
+
+.btn .icon {
+    color: currentColor;
+}
+
+
+/* ========================================
+   4. LANDING PAGE HERO
+======================================== */
+
+.hero {
+    background: var(--tint);
+    padding-block: 48px 112px;
+}
+
+.hero .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: center;
+}
+
+.hero p {
+    margin-block: 24px;
+    max-width: 576px;
+    font-size: 15px;
+    line-height: 22px;
+}
+
+.pillars {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-top: 24px;
+    font-size: 12px;
+    color: var(--navy);
+}
+
+.pillars li {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.circle {
+    display: grid;
+    place-items: center;
+    width: 36px;
+    height: 36px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+}
+
+figure {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+figure img {
+    display: block;
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    transition: transform .4s ease;
+}
+
+figure:hover img {
+    transform: scale(1.03);
+}
+
+figcaption {
+    position: absolute;
+    top: 17px;
+    right: 16px;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: rgba(22, 42, 92, .9);
+    color: #fff;
+    font-size: 12px;
+}
+
+
+/* ========================================
+   5. SEARCH SECTION
+======================================== */
+
+.search {
+    position: relative;
+    margin-top: -56px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr) auto;
+    gap: 16px;
+    align-items: end;
+    padding: 24px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, .1);
+}
+
+label span {
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    margin-bottom: 6px;
+    font-size: 12px;
+    color: var(--ink);
+}
+
+input,
+select {
+    width: 100%;
+    height: 42px;
+    padding-inline: 12px;
+    font: inherit;
+    color: var(--ink);
+    background: #F8FAFF;
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    outline: none;
+    transition: border-color .25s ease, box-shadow .25s ease;
+}
+
+input:hover,
+select:hover {
+    border-color: #A8BDEB;
+}
+
+input:focus,
+select:focus {
+    border-color: var(--blue);
+    box-shadow: 0 0 0 3px rgba(33, 81, 218, .12);
+}
+
+
+/* ========================================
+   6. HIGHLIGHTS
+======================================== */
+
+.highlights {
+    margin-top: 24px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    padding: 24px;
+    background: var(--tint);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+}
+
+.highlights > div {
+    display: flex;
+    gap: 14px;
+    padding-inline: 16px;
+}
+
+.highlights > div + div {
+    border-left: 1px solid var(--line);
+}
+
+.highlights .box {
+    background: #fff;
+    width: 44px;
+    height: 44px;
+    transition: transform .25s ease, background .25s ease;
+}
+
+.highlights > div:hover .box {
+    transform: translateY(-4px);
+    background: #E3EBFF;
+}
+
+.highlights h2 {
+    font-size: 14px;
+    line-height: 20px;
+}
+
+.highlights p {
+    font-size: 12px;
+    line-height: 18px;
+}
+
+
+/* ========================================
+   7. COMMON SECTIONS
+======================================== */
+
+.section {
+    padding-block: 48px;
+}
+
+.alt {
+    background: #F4F7FC;
+    border-block: 1px solid var(--line);
+}
+
+.section-head {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin-bottom: 24px;
+}
+
+.title {
+    border-left: 4px solid var(--blue);
+    padding-left: 16px;
+}
+
+.pill {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 10px 20px;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    background: #fff;
+    color: var(--link);
+    font-size: 12px;
+    transition: all .25s ease;
+}
+
+.pill:hover {
+    border-color: var(--blue);
+    background: var(--tint);
+    transform: translateY(-2px);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 24px;
+}
+
+.three {
+    grid-template-columns: repeat(3, 1fr);
+    text-align: left;
+}
+
+.card {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    padding: 24px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, .05);
+    transition:
+            transform .3s ease,
+            border-color .3s ease,
+            box-shadow .3s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    border-color: #B9C9EE;
+    box-shadow: 0 10px 25px rgba(22, 42, 92, .09);
+}
+
+.more {
+    margin-top: auto;
+    color: var(--link);
+    font-size: 12px;
+    transition: color .2s ease, gap .2s ease;
+}
+
+.more:hover {
+    color: var(--blue);
+}
+
+
+/* ========================================
+   8. ADMISSION CIRCULARS
+======================================== */
+
+.circular {
+    padding: 16px;
+    gap: 12px;
+}
+
+.circular .box {
+    width: 40px;
+    height: 40px;
+    font-size: 12px;
+}
+
+.circular h3 {
+    font-size: 14px;
+}
+
+.intake {
+    color: var(--link);
+}
+
+.top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.badge {
+    padding: 4px 10px;
+    border-radius: 99px;
+    font-size: 12px;
+    background: var(--tint);
+    color: var(--link);
+}
+
+.open .badge {
+    background: #ECFDF5;
+    color: #065F46;
+}
+
+.soon .badge {
+    background: #FFFBEB;
+    color: #92400E;
+}
+
+.closed .badge {
+    background: #FEE2E2;
+    color: #991B1B;
+}
+
+.closed .intake {
+    color: var(--text);
+}
+
+.deadline {
+    display: flex;
+    justify-content: space-between;
+    padding: 8px 12px;
+    background: #F8FAFF;
+    border: 1px solid var(--line);
+    font-size: 12px;
+}
+
+.deadline time {
+    font: 500 13px "Spline Sans Mono", monospace;
+    color: var(--ink);
+}
+
+.soon .deadline,
+.soon time {
+    background: #FFFBEB;
+    color: #92400E;
+}
+
+.view {
+    border: 1px solid var(--line);
+    border-radius: 8px;
+    color: var(--link);
+    font-size: 12px;
+    margin-top: auto;
+}
+
+.view:hover {
+    background: var(--blue);
+    border-color: var(--blue);
+    color: #fff;
+}
+
+
+/* ========================================
+   9. STEPS SECTION
+======================================== */
+
+.steps {
+    text-align: center;
+}
+
+.steps > .container > p {
+    margin: 8px 0 32px;
+}
+
+
+/* ========================================
+   10. CTA SECTION
+======================================== */
+
+.cta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+    margin-bottom: 56px;
+    padding: 48px;
+    background: var(--navy);
+    border-radius: 20px;
+    color: #E2E8F0;
+}
+
+.cta h2 {
+    color: #fff;
+}
+
+
+/* ========================================
+   11. FOOTER
+======================================== */
+
+footer {
+    background: var(--navy);
+    color: #E2E8F0;
+    font-size: 12px;
+    line-height: 18px;
+}
+
+.columns {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 32px;
+    padding-block: 48px;
+}
+
+.columns > div {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+footer h3,
+footer strong {
+    color: #fff;
+}
+
+footer a {
+    transition: color .2s ease;
+}
+
+footer a:hover {
+    color: #AFC5FF;
+}
+
+footer .icon {
+    color: #E2E8F0;
+    margin-right: 6px;
+}
+
+.social {
+    display: flex;
+    gap: 10px;
+}
+
+.social a {
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: #1E3775;
+    transition: background .25s ease, transform .25s ease;
+}
+
+.social a:hover {
+    background: var(--blue);
+    transform: translateY(-4px);
+}
+
+.social .icon {
+    margin: 0;
+}
+
+.copy {
+    padding: 16px;
+    text-align: center;
+    border-top: 1px solid #1E3775;
+}
+
+
+/* ========================================
+   12. ABOUT US - HERO
+======================================== */
+
+.about-hero {
+    padding-block: 64px;
+    border-bottom: 1px solid var(--line);
+}
+
+.tag,
+.kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: 600;
+    font-family: "Plus Jakarta Sans", sans-serif;
+}
+
+.tag {
+    margin-bottom: 20px;
+    padding: 6px 14px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 99px;
+    font-size: 12px;
+    color: var(--navy);
+    transition: all .25s ease;
+}
+
+.tag:hover {
+    background: var(--tint);
+    border-color: #B9C9EE;
+}
+
+.kicker {
+    color: var(--blue);
+}
+
+.about-hero p {
+    margin-block: 20px;
+}
+
+.about-hero .lead {
+    font: 600 16px/24px "Plus Jakarta Sans", sans-serif;
+    color: var(--navy);
+}
+
+.actions {
+    flex-wrap: wrap;
+}
+
+.bordered {
+    border: 1px solid var(--line);
+}
+
+.about-hero figure img,
+.who img {
+    height: 360px;
+    background: #fff;
+    border: 1px solid var(--line);
+    border-radius: 20px;
+}
+
+.note {
+    top: auto;
+    right: auto;
+    bottom: 17px;
+    left: 17px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background: rgba(255, 255, 255, .95);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    color: var(--text);
+}
+
+.note strong {
+    display: block;
+}
+
+.note small {
+    font: 400 12px/18px "Instrument Sans", sans-serif;
+}
+
+
+/* ========================================
+   13. ABOUT US - WHO WE ARE
+======================================== */
+
+.who {
+    padding-block: 64px;
+}
+
+.who .container,
+.duo {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 32px;
+    align-items: center;
+}
+
+.who h2,
+.who p {
+    margin-top: 16px;
+}
+
+.big {
+    font-size: 15px;
+    line-height: 22px;
+    color: var(--ink);
+}
+
+
+/* ========================================
+   14. ABOUT US - MISSION & VISION
+======================================== */
+
+.duo {
+    gap: 24px;
+    align-items: stretch;
+}
+
+.duo .card {
+    padding: 32px;
+    border-radius: 20px;
+}
+
+.duo h2 {
+    font-size: 20px;
+    line-height: 28px;
+}
+
+.vision {
+    background: var(--navy);
+    border-color: #1E3775;
+}
+
+.vision h2,
+.vision .big {
+    color: #fff;
+}
+
+.vision .box {
+    background: var(--blue);
+}
+
+.vision .icon {
+    color: #fff;
+}
+
+
+/* ========================================
+   15. ABOUT US - TEAM
+======================================== */
+
+.steps .card {
+    align-items: flex-start;
+    text-align: left;
+}
+
+.steps .member {
+    align-items: center;
+    text-align: center;
+}
+
+.member img {
+    width: 112px;
+    height: 112px;
+    background: var(--tint);
+    border: 2px solid var(--line);
+    border-radius: 50%;
+    object-fit: cover;
+    transition: transform .3s ease, border-color .3s ease;
+}
+
+.member:hover img {
+    transform: scale(1.06);
+    border-color: var(--blue);
+}
+
+.mail {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-top: auto;
+    padding: 8px 14px;
+    background: #F8FAFF;
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    color: var(--link);
+    font-size: 12px;
+    transition: all .25s ease;
+}
+
+.mail:hover {
+    background: var(--blue);
+    border-color: var(--blue);
+    color: #fff;
+}
+
+
+/* ========================================
+   16. GENERAL FOCUS STATES
+======================================== */
+
+a:focus-visible,
+button:focus-visible {
+    outline: 3px solid rgba(33, 81, 218, .35);
+    outline-offset: 3px;
+}
+
+
+/* ========================================
+   17. RESPONSIVE DESIGN
+======================================== */
+
+@media (max-width: 1000px) {
+
+    .hero .container {
+        grid-template-columns: 1fr;
+    }
+
+    .search,
+    .highlights,
+    .grid,
+    .columns {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .search button {
+        grid-column: 1 / -1;
+    }
+
+    .highlights {
+        gap: 24px;
+    }
+
+    .highlights > div + div {
+        border-left: 0;
+    }
+
+    .who .container,
+    .duo {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+
+    h1 {
+        font-size: 30px;
+        line-height: 38px;
+    }
+
+    h2 {
+        font-size: 22px;
+        line-height: 30px;
+    }
+
+    .header .container {
+        padding-block: 16px;
+    }
+
+    nav {
+        gap: 16px;
+    }
+
+    .hero {
+        padding-block: 36px 88px;
+    }
+
+    .search,
+    .highlights,
+    .grid,
+    .columns,
+    .three {
+        grid-template-columns: 1fr;
+    }
+
+    .search {
+        padding: 18px;
+    }
+
+    .cta {
+        padding: 24px;
+    }
+
+    .about-hero,
+    .who {
+        padding-block: 40px;
+    }
+
+    .about-hero figure img,
+    .who img {
+        height: 260px;
+    }
+
+    .duo .card {
+        padding: 24px;
+    }
+
+    .note {
+        left: 10px;
+        bottom: 10px;
+    }
+}
+
+
+/* ========================================
+   18. REDUCED MOTION ACCESSIBILITY
+======================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: .01ms !important;
+        animation-duration: .01ms !important;
+    }
+}
